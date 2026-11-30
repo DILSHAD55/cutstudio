@@ -1,6 +1,6 @@
 # Cut Studio
 
-Panel cutting plans, cabinets and quotes for iPhone, iPad and Mac.
+Cutting plans for furniture, shelves and DIY jobs, with an optional furniture designer, costing and quotes. For iPhone, iPad and Mac.
 
 This repository holds Cut Studio's support pages and its public issue tracker. The app's source code is not here.
 
