@@ -1,0 +1,17 @@
+name: A layout looks wrong
+description: Parts not placed, a layout that wastes material, or a cut that can't be made.
+labels: [layout]
+body:
+  - type: markdown
+    attributes:
+      value: "In the project, choose **Export ▸ Report a layout problem** and attach the file below. It holds only parts, sizes and cut settings (no customers, prices or notes)."
+  - type: textarea
+    id: what
+    attributes: {label: What looks wrong?}
+    validations: {required: true}
+  - type: textarea
+    id: file
+    attributes: {label: Layout report file, description: "Drag the .cutproject file here."}
+  - type: input
+    id: device
+    attributes: {label: Device and versions, placeholder: "iPad Air, iPadOS 26.1, Cut Studio 1.0"}

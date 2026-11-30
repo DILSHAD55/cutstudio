@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private message (purchases, anything with customer details)
+    url: https://dilshad.digital/cutstudio/support#message
+    about: Send us a message that only we can read.
+  - name: Email
+    url: mailto:info@dilshad.digital
+    about: info@dilshad.digital

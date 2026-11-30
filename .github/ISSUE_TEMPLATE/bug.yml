@@ -1,0 +1,18 @@
+name: Something isn't working
+description: A crash, an error, or something that behaves wrongly.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Do not include customer names, addresses, prices or screenshots that show them."
+  - type: textarea
+    id: what
+    attributes: {label: What happened?, description: "What did you do, what did you expect, and what happened instead?"}
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes: {label: Steps to repeat it}
+  - type: input
+    id: device
+    attributes: {label: Device and versions, placeholder: "iPhone 16, iOS 26.1, Cut Studio 1.0"}
+    validations: {required: true}

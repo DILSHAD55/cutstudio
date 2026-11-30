@@ -1,0 +1,8 @@
+name: Feature request
+description: Something Cut Studio should do.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes: {label: What would you like to do?, description: "Describe the job you are trying to get done."}
+    validations: {required: true}

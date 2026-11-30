@@ -1,0 +1,12 @@
+name: Translation correction
+description: A wrong or awkward word in your language.
+labels: [translation]
+body:
+  - type: input
+    id: lang
+    attributes: {label: Language}
+    validations: {required: true}
+  - type: textarea
+    id: fix
+    attributes: {label: "Where is it, what does it say, and what should it say?"}
+    validations: {required: true}
