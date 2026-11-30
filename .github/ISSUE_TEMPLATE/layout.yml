@@ -14,4 +14,4 @@ body:
     attributes: {label: Layout report file, description: "Drag the .cutproject file here."}
   - type: input
     id: device
-    attributes: {label: Device and versions, placeholder: "iPad Air, iPadOS 26.1, Cut Studio 1.0"}
+    attributes: {label: Device and versions, placeholder: "iPad Air, iPadOS 26.1, Cutlist Designer 1.0"}

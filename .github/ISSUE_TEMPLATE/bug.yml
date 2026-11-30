@@ -14,5 +14,5 @@ body:
     attributes: {label: Steps to repeat it}
   - type: input
     id: device
-    attributes: {label: Device and versions, placeholder: "iPhone 16, iOS 26.1, Cut Studio 1.0"}
+    attributes: {label: Device and versions, placeholder: "iPhone 16, iOS 26.1, Cutlist Designer 1.0"}
     validations: {required: true}

@@ -1,8 +1,8 @@
-# Cut Studio
+# Cutlist Designer
 
 Cutting plans for furniture, shelves and DIY jobs, with an optional furniture designer, costing and quotes. For iPhone, iPad and Mac.
 
-This repository holds Cut Studio's support pages and its public issue tracker. The app's source code is not here.
+This repository holds Cutlist Designer's support pages and its public issue tracker. The app's source code is not here.
 
 - Website: https://dilshad.digital/cutstudio
 - Support and message form: https://dilshad.digital/cutstudio/support
